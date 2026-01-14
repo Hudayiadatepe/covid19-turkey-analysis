@@ -34,24 +34,34 @@ This project was developed to demonstrate data science and analytical skills for
 #### Seasonal Pattern Analysis
 **Research Question:** Does COVID-19 show seasonal behavior?
 
-**Finding:** Strong seasonal variation detected, with Spring accounting for nearly 50% of all cases. This aligns with known respiratory virus patterns.
+**Finding:** Strong seasonal variation detected, with Spring accounting for 44.5% of all cases. This aligns with known respiratory virus patterns showing increased transmission in specific seasons.
 
 #### Weekday vs Weekend Reporting
 **Research Question:** Do reported cases differ between weekdays and weekends?
 
-**Finding:** Weekday cases are systematically higher than weekend cases (1.9% difference), likely due to reduced testing capacity on weekends rather than actual transmission differences.
+**Finding:** Only 1.9% difference between weekday and weekend cases - significantly lower than the 15-25% drops commonly seen in other countries. This indicates Turkey maintained consistent testing capacity throughout the week, unlike many countries with reduced laboratory operations on weekends.
 
 #### Peak Month Identification
 **Research Question:** Which months experienced the highest surge?
 
-**Finding:** April, September, and October were the peak months, representing 28.9% of total cases. These likely correspond to different variant waves.
+**Finding:** April, September, and October were the peak months, representing 55.6% of total cases. These concentrated surges likely correspond to different variant waves (Alpha, Delta, Omicron).
 
 ## Key Findings
 
-1. **Seasonal Pattern:** Nearly 50% of cases occurred in Spring months
-2. **Reporting Bias:** Weekday-weekend disparity suggests operational rather than epidemiological factors
-3. **Concentrated Surges:** Three specific months drove the majority of cases
+1. **Seasonal Pattern:** 44.5% of cases occurred in Spring months, demonstrating clear seasonal behavior
+2. **Minimal Reporting Bias:** Only 1.9% difference between weekday and weekend cases - indicating consistent testing throughout the week
+3. **Concentrated Surges:** Top 3 months (April, September, October) account for 55.6% of all cases
 4. **Overall Impact:** CFR of 2.72%, recovery rate of 86.61%
+
+## Key Metrics Explanation
+
+**Case Fatality Rate (CFR): 2.72%**
+- Higher than global average (~1%), likely reflecting early pandemic data when treatments were less developed and Alpha/Delta variants were more severe
+- Indicates approximately 27 deaths per 1,000 confirmed cases
+
+**Recovery Rate: 86.61%**
+- Shows majority of cases resulted in recovery
+- Lower than some countries due to dataset timeframe and case definitions
 
 ## Technical Highlights
 
@@ -120,7 +130,7 @@ Seeking Summer 2026 Internship
 **Contact:**
 - LinkedIn: www.linkedin.com/in/hüdayi-adatepe-9073121b8
 - Email: dayihamza_60@hotmail.com
-- GitHub: https://github.com/Hudayiadatepe
+- GitHub: @Hudayiadatepe(https://github.com/Hudayiadatepe)
 
 ## License
 
